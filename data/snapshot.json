@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-26T10:12:49.015Z",
+  "generatedAt": "2026-12-09T21:35:09.362Z",
   "sources": [
     {
       "id": "west-copper-en-2021",
@@ -62923,6 +62923,416 @@
       "cash": 3520.5,
       "threeMonth": 3394,
       "stocks": 143450
+    },
+    {
+      "metal": "copper",
+      "date": "2026-11-26",
+      "sourceIds": [
+        "west-copper-en-2026",
+        "west-copper-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 11965,
+      "threeMonth": 11960,
+      "stocks": 337925
+    },
+    {
+      "metal": "lead",
+      "date": "2026-11-26",
+      "sourceIds": [
+        "west-lead-en-2026",
+        "west-lead-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 1844,
+      "threeMonth": 1869,
+      "stocks": 253825
+    },
+    {
+      "metal": "zinc",
+      "date": "2026-11-26",
+      "sourceIds": [
+        "west-zinc-en-2026",
+        "west-zinc-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 3646,
+      "threeMonth": 3523,
+      "stocks": 143325
+    },
+    {
+      "metal": "copper",
+      "date": "2026-11-27",
+      "sourceIds": [
+        "west-copper-en-2026",
+        "west-copper-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 12311.5,
+      "threeMonth": 12330,
+      "stocks": 338325
+    },
+    {
+      "metal": "lead",
+      "date": "2026-11-27",
+      "sourceIds": [
+        "west-lead-en-2026",
+        "west-lead-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 1840,
+      "threeMonth": 1871,
+      "stocks": 252225
+    },
+    {
+      "metal": "zinc",
+      "date": "2026-11-27",
+      "sourceIds": [
+        "west-zinc-en-2026",
+        "west-zinc-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 3677,
+      "threeMonth": 3565,
+      "stocks": 143050
+    },
+    {
+      "metal": "copper",
+      "date": "2026-11-30",
+      "sourceIds": [
+        "west-copper-en-2026",
+        "west-copper-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 12177,
+      "threeMonth": 12173,
+      "stocks": 346175
+    },
+    {
+      "metal": "lead",
+      "date": "2026-11-30",
+      "sourceIds": [
+        "west-lead-en-2026",
+        "west-lead-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 1835,
+      "threeMonth": 1860,
+      "stocks": 248650
+    },
+    {
+      "metal": "zinc",
+      "date": "2026-11-30",
+      "sourceIds": [
+        "west-zinc-en-2026",
+        "west-zinc-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 3715,
+      "threeMonth": 3592.5,
+      "stocks": 142475
+    },
+    {
+      "metal": "copper",
+      "date": "2026-12-01",
+      "sourceIds": [
+        "west-copper-en-2026",
+        "west-copper-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 12292,
+      "threeMonth": 12310,
+      "stocks": 352275
+    },
+    {
+      "metal": "lead",
+      "date": "2026-12-01",
+      "sourceIds": [
+        "west-lead-en-2026",
+        "west-lead-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 1843,
+      "threeMonth": 1873,
+      "stocks": 244025
+    },
+    {
+      "metal": "zinc",
+      "date": "2026-12-01",
+      "sourceIds": [
+        "west-zinc-en-2026",
+        "west-zinc-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 3707,
+      "threeMonth": 3602,
+      "stocks": 142475
+    },
+    {
+      "metal": "copper",
+      "date": "2026-12-02",
+      "sourceIds": [
+        "west-copper-en-2026",
+        "west-copper-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 12296.5,
+      "threeMonth": 12330,
+      "stocks": 352375
+    },
+    {
+      "metal": "lead",
+      "date": "2026-12-02",
+      "sourceIds": [
+        "west-lead-en-2026",
+        "west-lead-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 1856,
+      "threeMonth": 1876,
+      "stocks": 242525
+    },
+    {
+      "metal": "zinc",
+      "date": "2026-12-02",
+      "sourceIds": [
+        "west-zinc-en-2026",
+        "west-zinc-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 3711,
+      "threeMonth": 3602,
+      "stocks": 142650
+    },
+    {
+      "metal": "copper",
+      "date": "2026-12-03",
+      "sourceIds": [
+        "west-copper-en-2026",
+        "west-copper-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 12276.5,
+      "threeMonth": 12322,
+      "stocks": 347525
+    },
+    {
+      "metal": "lead",
+      "date": "2026-12-03",
+      "sourceIds": [
+        "west-lead-en-2026",
+        "west-lead-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 1837.5,
+      "threeMonth": 1866,
+      "stocks": 241025
+    },
+    {
+      "metal": "zinc",
+      "date": "2026-12-03",
+      "sourceIds": [
+        "west-zinc-en-2026",
+        "west-zinc-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 3525.5,
+      "threeMonth": 3519,
+      "stocks": 142275
+    },
+    {
+      "metal": "copper",
+      "date": "2026-12-04",
+      "sourceIds": [
+        "west-copper-en-2026",
+        "west-copper-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 12106.5,
+      "threeMonth": 12175,
+      "stocks": 343825
+    },
+    {
+      "metal": "lead",
+      "date": "2026-12-04",
+      "sourceIds": [
+        "west-lead-en-2026",
+        "west-lead-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 1860,
+      "threeMonth": 1887,
+      "stocks": 241375
+    },
+    {
+      "metal": "zinc",
+      "date": "2026-12-04",
+      "sourceIds": [
+        "west-zinc-en-2026",
+        "west-zinc-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 3538.5,
+      "threeMonth": 3541.5,
+      "stocks": 142100
+    },
+    {
+      "metal": "copper",
+      "date": "2026-12-07",
+      "sourceIds": [
+        "west-copper-en-2026",
+        "west-copper-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 12075.5,
+      "threeMonth": 12145,
+      "stocks": 340650
+    },
+    {
+      "metal": "lead",
+      "date": "2026-12-07",
+      "sourceIds": [
+        "west-lead-en-2026",
+        "west-lead-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 1857,
+      "threeMonth": 1881,
+      "stocks": 240100
+    },
+    {
+      "metal": "zinc",
+      "date": "2026-12-07",
+      "sourceIds": [
+        "west-zinc-en-2026",
+        "west-zinc-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 3506,
+      "threeMonth": 3510,
+      "stocks": 142525
+    },
+    {
+      "metal": "copper",
+      "date": "2026-12-08",
+      "sourceIds": [
+        "west-copper-en-2026",
+        "west-copper-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 12095.5,
+      "threeMonth": 12160,
+      "stocks": 338925
+    },
+    {
+      "metal": "lead",
+      "date": "2026-12-08",
+      "sourceIds": [
+        "west-lead-en-2026",
+        "west-lead-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 1858,
+      "threeMonth": 1881,
+      "stocks": 239050
+    },
+    {
+      "metal": "zinc",
+      "date": "2026-12-08",
+      "sourceIds": [
+        "west-zinc-en-2026",
+        "west-zinc-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "reasons": {},
+      "cash": 3481,
+      "threeMonth": 3480,
+      "stocks": 144225
+    },
+    {
+      "metal": "copper",
+      "date": "2026-12-09",
+      "cash": 12195,
+      "threeMonth": null,
+      "stocks": null,
+      "sourceIds": [
+        "wieland"
+      ],
+      "reasons": {
+        "threeMonth": "Wieland cenu 3M neposkytuje; hlavní zdroj dosud chybí.",
+        "stocks": "Wieland zásoby neposkytuje; hlavní zdroj dosud chybí."
+      },
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "verification": "Cash: shoda dvou načtení Wielandu; nejde o nezávislé zdroje. Další dostupné řady případně ověřeny EN/DE Westmetall."
+    },
+    {
+      "metal": "zinc",
+      "date": "2026-12-09",
+      "cash": 3503.5,
+      "threeMonth": null,
+      "stocks": null,
+      "sourceIds": [
+        "wieland"
+      ],
+      "reasons": {
+        "threeMonth": "Wieland cenu 3M neposkytuje; hlavní zdroj dosud chybí.",
+        "stocks": "Wieland zásoby neposkytuje; hlavní zdroj dosud chybí."
+      },
+      "retrievedAt": "2026-12-09T21:35:03.803Z",
+      "verification": "Cash: shoda dvou načtení Wielandu; nejde o nezávislé zdroje. Další dostupné řady případně ověřeny EN/DE Westmetall."
     }
   ],
   "fx": [
@@ -73306,6 +73716,76 @@
       "eurCzk": 24.435,
       "sourceId": "cnb",
       "retrievedAt": "2026-11-26T10:08:30.045Z"
+    },
+    {
+      "date": "2026-11-26",
+      "usdCzk": 22.283,
+      "eurCzk": 24.455,
+      "sourceId": "cnb",
+      "retrievedAt": "2026-12-09T21:35:03.803Z"
+    },
+    {
+      "date": "2026-11-27",
+      "usdCzk": 22.312,
+      "eurCzk": 24.435,
+      "sourceId": "cnb",
+      "retrievedAt": "2026-12-09T21:35:03.803Z"
+    },
+    {
+      "date": "2026-11-30",
+      "usdCzk": 22.404,
+      "eurCzk": 24.41,
+      "sourceId": "cnb",
+      "retrievedAt": "2026-12-09T21:35:03.803Z"
+    },
+    {
+      "date": "2026-12-01",
+      "usdCzk": 22.33,
+      "eurCzk": 24.36,
+      "sourceId": "cnb",
+      "retrievedAt": "2026-12-09T21:35:03.803Z"
+    },
+    {
+      "date": "2026-12-02",
+      "usdCzk": 22.4,
+      "eurCzk": 24.335,
+      "sourceId": "cnb",
+      "retrievedAt": "2026-12-09T21:35:03.803Z"
+    },
+    {
+      "date": "2026-12-03",
+      "usdCzk": 22.479,
+      "eurCzk": 24.335,
+      "sourceId": "cnb",
+      "retrievedAt": "2026-12-09T21:35:03.803Z"
+    },
+    {
+      "date": "2026-12-04",
+      "usdCzk": 22.589,
+      "eurCzk": 24.4,
+      "sourceId": "cnb",
+      "retrievedAt": "2026-12-09T21:35:03.803Z"
+    },
+    {
+      "date": "2026-12-07",
+      "usdCzk": 22.444,
+      "eurCzk": 24.39,
+      "sourceId": "cnb",
+      "retrievedAt": "2026-12-09T21:35:03.803Z"
+    },
+    {
+      "date": "2026-12-08",
+      "usdCzk": 22.577,
+      "eurCzk": 24.485,
+      "sourceId": "cnb",
+      "retrievedAt": "2026-12-09T21:35:03.803Z"
+    },
+    {
+      "date": "2026-12-09",
+      "usdCzk": 22.46,
+      "eurCzk": 24.45,
+      "sourceId": "cnb",
+      "retrievedAt": "2026-12-09T21:35:03.803Z"
     }
   ],
   "inflation": [
@@ -76976,6 +77456,96 @@
           "message": "Poslední dostupný měsíc 2026-10; kontrola 2026-11-21. "
         }
       ]
+    },
+    {
+      "id": "collect-2026-12-09T21-35-09-362Z-aa0893",
+      "startedAt": "2026-12-09T21:35:03.803Z",
+      "finishedAt": "2026-12-09T21:35:09.362Z",
+      "status": "ok",
+      "loaded": 39,
+      "missing": [],
+      "validation": "passed",
+      "message": "Deterministický sběr veřejných tabulek. Starší historie a reporty zachovány.",
+      "sourceStatus": [
+        {
+          "sourceId": "uk-bank-holidays",
+          "status": "ok",
+          "latestDate": "2029-12-26",
+          "message": "Kalendář britských bankovních svátků pro výpočet pokrytí."
+        },
+        {
+          "sourceId": "west-copper-en-2026",
+          "status": "ok",
+          "latestDate": "2026-12-08",
+          "message": "Načtena jazyková verze stejného zdroje."
+        },
+        {
+          "sourceId": "west-copper-de-2026",
+          "status": "ok",
+          "latestDate": "2026-12-08",
+          "message": "Načtena jazyková verze stejného zdroje."
+        },
+        {
+          "sourceId": "west-zinc-en-2026",
+          "status": "ok",
+          "latestDate": "2026-12-08",
+          "message": "Načtena jazyková verze stejného zdroje."
+        },
+        {
+          "sourceId": "west-zinc-de-2026",
+          "status": "ok",
+          "latestDate": "2026-12-08",
+          "message": "Načtena jazyková verze stejného zdroje."
+        },
+        {
+          "sourceId": "west-lead-en-2026",
+          "status": "ok",
+          "latestDate": "2026-12-08",
+          "message": "Načtena jazyková verze stejného zdroje."
+        },
+        {
+          "sourceId": "west-lead-de-2026",
+          "status": "ok",
+          "latestDate": "2026-12-08",
+          "message": "Načtena jazyková verze stejného zdroje."
+        },
+        {
+          "sourceId": "wieland",
+          "status": "ok",
+          "latestDate": "2026-12-09",
+          "message": "Dvě shodná načtení; pouze Cash mědi a zinku, přednost má hlavní zdroj."
+        },
+        {
+          "sourceId": "cnb",
+          "status": "ok",
+          "latestDate": "2026-12-09",
+          "message": "Roční tabulka ČNB 2026"
+        },
+        {
+          "sourceId": "csu-cpi-2025",
+          "status": "ok",
+          "latestDate": "2026-10-01",
+          "message": "Poslední dostupný měsíc 2026-10; kontrola 2026-11-21. "
+        },
+        {
+          "sourceId": "eurostat-cz-ppi-2021",
+          "status": "ok",
+          "latestDate": "2026-09-01",
+          "message": "Poslední dostupný měsíc 2026-09; kontrola 2026-12-09. "
+        },
+        {
+          "sourceId": "eurostat-ea-hicp-2025",
+          "status": "ok",
+          "latestDate": "2026-10-01",
+          "message": "Poslední dostupný měsíc 2026-10; kontrola 2026-11-21. "
+        },
+        {
+          "sourceId": "bls-us-cpi-nsa",
+          "status": "ok",
+          "latestDate": "2026-10-01",
+          "message": "Poslední dostupný měsíc 2026-10; kontrola 2026-11-21. "
+        }
+      ]
     }
   ],
   "exclusions": [
@@ -77061,7 +77631,15 @@
       "2028-05-29",
       "2028-08-28",
       "2028-12-25",
-      "2028-12-26"
+      "2028-12-26",
+      "2029-01-01",
+      "2029-03-30",
+      "2029-04-02",
+      "2029-05-07",
+      "2029-05-28",
+      "2029-08-27",
+      "2029-12-25",
+      "2029-12-26"
     ],
     "years": [
       2021,
@@ -77071,9 +77649,10 @@
       2025,
       2026,
       2027,
-      2028
+      2028,
+      2029
     ],
     "sourceId": "uk-bank-holidays",
-    "retrievedAt": "2026-11-26T10:08:30.045Z"
+    "retrievedAt": "2026-12-09T21:35:03.803Z"
   }
 }
