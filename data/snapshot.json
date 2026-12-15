@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T21:35:09.362Z",
+  "generatedAt": "2026-12-15T13:06:19.626Z",
   "sources": [
     {
       "id": "west-copper-en-2021",
@@ -294,6 +294,12 @@
       "id": "reuters-2026-11-26",
       "name": "Reuters přes Business Recorder · 26. 11. 2026",
       "url": "https://www.brecorder.com/news/40450844/copper-bounces-back-toward-12000-as-us-tariff-fears-ease",
+      "kind": "news"
+    },
+    {
+      "id": "reuters-2026-12-14",
+      "name": "Reuters přes Business Recorder · 14. 12. 2026",
+      "url": "https://www.brecorder.com/news/amp/40453557",
       "kind": "news"
     }
   ],
@@ -63305,34 +63311,170 @@
     {
       "metal": "copper",
       "date": "2026-12-09",
-      "cash": 12195,
-      "threeMonth": null,
-      "stocks": null,
       "sourceIds": [
-        "wieland"
+        "west-copper-en-2026",
+        "west-copper-de-2026"
       ],
-      "reasons": {
-        "threeMonth": "Wieland cenu 3M neposkytuje; hlavní zdroj dosud chybí.",
-        "stocks": "Wieland zásoby neposkytuje; hlavní zdroj dosud chybí."
-      },
-      "retrievedAt": "2026-12-09T21:35:03.803Z",
-      "verification": "Cash: shoda dvou načtení Wielandu; nejde o nezávislé zdroje. Další dostupné řady případně ověřeny EN/DE Westmetall."
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-15T13:05:19.851Z",
+      "reasons": {},
+      "cash": 12195,
+      "threeMonth": 12265,
+      "stocks": 336525
+    },
+    {
+      "metal": "lead",
+      "date": "2026-12-09",
+      "sourceIds": [
+        "west-lead-en-2026",
+        "west-lead-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-15T13:05:19.851Z",
+      "reasons": {},
+      "cash": 1883.5,
+      "threeMonth": 1890,
+      "stocks": 238650
     },
     {
       "metal": "zinc",
       "date": "2026-12-09",
-      "cash": 3503.5,
-      "threeMonth": null,
-      "stocks": null,
       "sourceIds": [
-        "wieland"
+        "west-zinc-en-2026",
+        "west-zinc-de-2026"
       ],
-      "reasons": {
-        "threeMonth": "Wieland cenu 3M neposkytuje; hlavní zdroj dosud chybí.",
-        "stocks": "Wieland zásoby neposkytuje; hlavní zdroj dosud chybí."
-      },
-      "retrievedAt": "2026-12-09T21:35:03.803Z",
-      "verification": "Cash: shoda dvou načtení Wielandu; nejde o nezávislé zdroje. Další dostupné řady případně ověřeny EN/DE Westmetall."
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-15T13:05:19.851Z",
+      "reasons": {},
+      "cash": 3503.5,
+      "threeMonth": 3497.5,
+      "stocks": 148075
+    },
+    {
+      "metal": "copper",
+      "date": "2026-12-10",
+      "sourceIds": [
+        "west-copper-en-2026",
+        "west-copper-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-15T13:05:19.851Z",
+      "reasons": {},
+      "cash": 12270,
+      "threeMonth": 12291,
+      "stocks": 331075
+    },
+    {
+      "metal": "lead",
+      "date": "2026-12-10",
+      "sourceIds": [
+        "west-lead-en-2026",
+        "west-lead-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-15T13:05:19.851Z",
+      "reasons": {},
+      "cash": 1909,
+      "threeMonth": 1912.5,
+      "stocks": 236500
+    },
+    {
+      "metal": "zinc",
+      "date": "2026-12-10",
+      "sourceIds": [
+        "west-zinc-en-2026",
+        "west-zinc-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-15T13:05:19.851Z",
+      "reasons": {},
+      "cash": 3550,
+      "threeMonth": 3535,
+      "stocks": 147850
+    },
+    {
+      "metal": "copper",
+      "date": "2026-12-11",
+      "sourceIds": [
+        "west-copper-en-2026",
+        "west-copper-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-15T13:05:19.851Z",
+      "reasons": {},
+      "cash": 12007,
+      "threeMonth": 12055.5,
+      "stocks": 332850
+    },
+    {
+      "metal": "lead",
+      "date": "2026-12-11",
+      "sourceIds": [
+        "west-lead-en-2026",
+        "west-lead-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-15T13:05:19.851Z",
+      "reasons": {},
+      "cash": 1872.5,
+      "threeMonth": 1886,
+      "stocks": 234625
+    },
+    {
+      "metal": "zinc",
+      "date": "2026-12-11",
+      "sourceIds": [
+        "west-zinc-en-2026",
+        "west-zinc-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-15T13:05:19.851Z",
+      "reasons": {},
+      "cash": 3495,
+      "threeMonth": 3470,
+      "stocks": 147575
+    },
+    {
+      "metal": "copper",
+      "date": "2026-12-14",
+      "sourceIds": [
+        "west-copper-en-2026",
+        "west-copper-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-15T13:05:19.851Z",
+      "reasons": {},
+      "cash": 11696,
+      "threeMonth": 11758,
+      "stocks": 334325
+    },
+    {
+      "metal": "lead",
+      "date": "2026-12-14",
+      "sourceIds": [
+        "west-lead-en-2026",
+        "west-lead-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-15T13:05:19.851Z",
+      "reasons": {},
+      "cash": 1850,
+      "threeMonth": 1880,
+      "stocks": 234000
+    },
+    {
+      "metal": "zinc",
+      "date": "2026-12-14",
+      "sourceIds": [
+        "west-zinc-en-2026",
+        "west-zinc-de-2026"
+      ],
+      "verification": "Shoda EN/DE stejného sekundárního zdroje; nejde o nezávislé ověření.",
+      "retrievedAt": "2026-12-15T13:05:19.851Z",
+      "reasons": {},
+      "cash": 3421.5,
+      "threeMonth": 3413,
+      "stocks": 147500
     }
   ],
   "fx": [
@@ -73786,6 +73928,27 @@
       "eurCzk": 24.45,
       "sourceId": "cnb",
       "retrievedAt": "2026-12-09T21:35:03.803Z"
+    },
+    {
+      "date": "2026-12-10",
+      "usdCzk": 22.546,
+      "eurCzk": 24.47,
+      "sourceId": "cnb",
+      "retrievedAt": "2026-12-15T13:05:19.851Z"
+    },
+    {
+      "date": "2026-12-11",
+      "usdCzk": 22.647,
+      "eurCzk": 24.495,
+      "sourceId": "cnb",
+      "retrievedAt": "2026-12-15T13:05:19.851Z"
+    },
+    {
+      "date": "2026-12-14",
+      "usdCzk": 22.789,
+      "eurCzk": 24.51,
+      "sourceId": "cnb",
+      "retrievedAt": "2026-12-15T13:05:19.851Z"
     }
   ],
   "inflation": [
@@ -74280,6 +74443,13 @@
       "retrievedAt": "2026-11-21T20:06:23.387Z"
     },
     {
+      "month": "2026-11",
+      "value": 102.7,
+      "series": "cz-cpi",
+      "sourceId": "csu-cpi-2025",
+      "retrievedAt": "2026-12-15T13:05:19.851Z"
+    },
+    {
       "month": "2021-01",
       "value": 95,
       "series": "cz-ppi",
@@ -74761,6 +74931,13 @@
       "series": "cz-ppi",
       "sourceId": "eurostat-cz-ppi-2021",
       "retrievedAt": "2026-11-21T20:06:23.387Z"
+    },
+    {
+      "month": "2026-10",
+      "value": 128.7,
+      "series": "cz-ppi",
+      "sourceId": "eurostat-cz-ppi-2021",
+      "retrievedAt": "2026-12-15T13:05:19.851Z"
     },
     {
       "month": "2021-01",
@@ -75734,6 +75911,13 @@
       "series": "us-cpi",
       "sourceId": "bls-us-cpi-nsa",
       "retrievedAt": "2026-11-21T20:06:23.387Z"
+    },
+    {
+      "month": "2026-11",
+      "value": 336.04,
+      "series": "us-cpi",
+      "sourceId": "bls-us-cpi-nsa",
+      "retrievedAt": "2026-12-15T13:05:19.851Z"
     }
   ],
   "dailyReports": [
@@ -76227,6 +76411,90 @@
       "id": "daily-2026-11-26-r1",
       "revision": 1,
       "createdAt": "2026-11-26T10:12:49.015Z"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Měď: pokles pokračuje · Zinek: spread blízko rovnováhy · Olovo: relativně stabilnější",
+      "summary": "Poslední ověřený den přinesl pokles všech tří Cash cen. Týdenní i měsíční cenové změny jsou záporné; olovo vykazuje menší měsíční oslabení než měď a zinek. Zinek má jen malý kladný spread, měď a olovo contango. Čísla tabulek počítá aplikace.",
+      "metals": [
+        "copper",
+        "zinc",
+        "lead"
+      ],
+      "risk": {
+        "overall": 4,
+        "copper": 4,
+        "zinc": 4,
+        "lead": 3
+      },
+      "riskNotes": {
+        "overall": "Současné denní i týdenní oslabování kovů zvyšuje nejistotu. Jde o úsudek AI.",
+        "copper": "Výraznější denní pokles a záporný měsíční trend nepotvrzují stabilizaci.",
+        "zinc": "Pokles ceny a malý kladný spread oslabují dřívější signál napjaté okamžité dostupnosti.",
+        "lead": "Relativně menší měsíční pokles, ale denní i týdenní změna zůstává záporná."
+      },
+      "factors": [
+        {
+          "type": "fact",
+          "title": "Silnější dolar a sklady zatěžují měď",
+          "text": "Reuters 14. prosince popsal tlak silnějšího dolaru a vyšších zásob na měď. Průběžné kotace článku nejsou denními cenami Official.",
+          "sourceIds": [
+            "reuters-2026-12-14"
+          ],
+          "urls": [
+            "https://www.brecorder.com/news/amp/40453557"
+          ]
+        },
+        {
+          "type": "interpretation",
+          "title": "Společný cenový tlak",
+          "text": "Všechny tři Cash řady mají zápornou denní i týdenní změnu. Závěr se týká pozorované ceny, nikoli odhadu globální poptávky.",
+          "sourceIds": [
+            "west-copper-en-2026",
+            "west-zinc-en-2026",
+            "west-lead-en-2026"
+          ],
+          "urls": []
+        }
+      ],
+      "outlook": "Dalších 24–72 hodin sleduj potvrzení či přerušení poklesu v uzavřených denních datech. Jediný odraz nestačí k závěru o změně trendu.",
+      "watch": [
+        "Nové společně datované Cash, 3M a skladové údaje.",
+        "Zda zinkový spread zůstane kladný.",
+        "Kurz ČNB a konkrétní dodavatelské prémie."
+      ],
+      "decisionPoints": [
+        "Pro konkrétní nákup porovnej referenční cenu s vlastní nabídkou dodavatele, prémií a kurzem.",
+        "Při vyšší volatilitě zvaž rozložení termínů podle skutečné spotřeby; radar nezná zásoby, smlouvy ani finanční situaci odběratele.",
+        "Před závěrem zkontroluj datum každého údaje. Chybějící řada není nulová hodnota ani potvrzení stability."
+      ],
+      "sources": [
+        "reuters-2026-12-14",
+        "west-copper-en-2026",
+        "west-copper-de-2026",
+        "west-zinc-en-2026",
+        "west-zinc-de-2026",
+        "west-lead-en-2026",
+        "west-lead-de-2026",
+        "cnb",
+        "csu-cpi-2025",
+        "eurostat-cz-ppi-2021",
+        "eurostat-ea-hicp-2025",
+        "bls-us-cpi-nsa"
+      ],
+      "dataThrough": "2026-12-14",
+      "sections": [
+        {
+          "title": "Opožděné dokončení",
+          "text": "Pondělní běh dokončen v úterý 15. prosince. Report není zpětně datovaný. Historie cen a kurzů byla doplněna; texty za vynechané dny se nevymýšlejí."
+        }
+      ],
+      "scenarios": [],
+      "bullBear": [],
+      "forecasts": [],
+      "id": "daily-2026-12-15-r1",
+      "revision": 1,
+      "createdAt": "2026-12-15T13:06:19.458Z"
     }
   ],
   "weeklyReports": [
@@ -76674,6 +76942,156 @@
       "id": "weekly-2026-11-24-r1",
       "revision": 1,
       "createdAt": "2026-11-24T09:00:18.246Z"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Týdenní analýza · opožděné pondělní vydání",
+      "summary": "Poslední ověřený den přinesl pokles všech tří Cash cen. Týdenní i měsíční cenové změny jsou záporné; olovo vykazuje menší měsíční oslabení než měď a zinek. Zinek má jen malý kladný spread, měď a olovo contango. Čísla tabulek počítá aplikace.",
+      "metals": [
+        "copper",
+        "zinc",
+        "lead"
+      ],
+      "risk": {
+        "overall": 4,
+        "copper": 4,
+        "zinc": 4,
+        "lead": 3
+      },
+      "riskNotes": {
+        "overall": "Současné denní i týdenní oslabování kovů zvyšuje nejistotu. Jde o úsudek AI.",
+        "copper": "Výraznější denní pokles a záporný měsíční trend nepotvrzují stabilizaci.",
+        "zinc": "Pokles ceny a malý kladný spread oslabují dřívější signál napjaté okamžité dostupnosti.",
+        "lead": "Relativně menší měsíční pokles, ale denní i týdenní změna zůstává záporná."
+      },
+      "factors": [
+        {
+          "type": "fact",
+          "title": "Silnější dolar a sklady zatěžují měď",
+          "text": "Reuters 14. prosince popsal tlak silnějšího dolaru a vyšších zásob na měď. Průběžné kotace článku nejsou denními cenami Official.",
+          "sourceIds": [
+            "reuters-2026-12-14"
+          ],
+          "urls": [
+            "https://www.brecorder.com/news/amp/40453557"
+          ]
+        },
+        {
+          "type": "interpretation",
+          "title": "Společný cenový tlak",
+          "text": "Všechny tři Cash řady mají zápornou denní i týdenní změnu. Závěr se týká pozorované ceny, nikoli odhadu globální poptávky.",
+          "sourceIds": [
+            "west-copper-en-2026",
+            "west-zinc-en-2026",
+            "west-lead-en-2026"
+          ],
+          "urls": []
+        }
+      ],
+      "outlook": "Dalších 24–72 hodin sleduj potvrzení či přerušení poklesu v uzavřených denních datech. Jediný odraz nestačí k závěru o změně trendu.",
+      "watch": [
+        "Nové společně datované Cash, 3M a skladové údaje.",
+        "Zda zinkový spread zůstane kladný.",
+        "Kurz ČNB a konkrétní dodavatelské prémie."
+      ],
+      "decisionPoints": [
+        "Pro konkrétní nákup porovnej referenční cenu s vlastní nabídkou dodavatele, prémií a kurzem.",
+        "Při vyšší volatilitě zvaž rozložení termínů podle skutečné spotřeby; radar nezná zásoby, smlouvy ani finanční situaci odběratele.",
+        "Před závěrem zkontroluj datum každého údaje. Chybějící řada není nulová hodnota ani potvrzení stability."
+      ],
+      "sources": [
+        "reuters-2026-12-14",
+        "west-copper-en-2026",
+        "west-copper-de-2026",
+        "west-zinc-en-2026",
+        "west-zinc-de-2026",
+        "west-lead-en-2026",
+        "west-lead-de-2026",
+        "cnb",
+        "csu-cpi-2025",
+        "eurostat-cz-ppi-2021",
+        "eurostat-ea-hicp-2025",
+        "bls-us-cpi-nsa"
+      ],
+      "dataThrough": "2026-12-14",
+      "sections": [
+        {
+          "title": "Opožděné dokončení",
+          "text": "Pondělní běh dokončen v úterý 15. prosince. Report není zpětně datovaný. Historie cen a kurzů byla doplněna; texty za vynechané dny se nevymýšlejí."
+        },
+        {
+          "title": "Změna a omezení",
+          "text": "Proti poslednímu týdennímu vydání přibylo více denních pozorování. Současný obraz ukazuje společný cenový tlak a užší backwardation zinku. Tabulky obsahují deterministická kvartální a inflační srovnání. Čerstvá primární institucionální prognóza z posledních tří dnů nebyla při rešerši ověřena."
+        }
+      ],
+      "scenarios": [
+        {
+          "horizon": "1–4 týdny",
+          "title": "Stabilizace",
+          "text": "Cena nachází rovnováhu.",
+          "confirms": "Opakovaná stabilní pozorování a potvrzená poptávka.",
+          "invalidates": "Nová minima a růst skladových zásob."
+        },
+        {
+          "horizon": "1–4 týdny",
+          "title": "Další oslabení",
+          "text": "Slabší poptávka nebo dostupnější nabídka tlačí ceny níže.",
+          "confirms": "Pokles cen doprovázený růstem zásob.",
+          "invalidates": "Trvalý růst cen a úbytek zásob."
+        },
+        {
+          "horizon": "1–4 týdny",
+          "title": "Obnovené napětí nabídky",
+          "text": "Výpadky dodávek mohou zvednout okamžitou cenu.",
+          "confirms": "Doložené výpadky, širší backwardation a úbytek zásob.",
+          "invalidates": "Dostupnější dodávky a contango."
+        },
+        {
+          "horizon": "3–12 měsíců",
+          "title": "Stabilizace",
+          "text": "Cena nachází rovnováhu.",
+          "confirms": "Opakovaná stabilní pozorování a potvrzená poptávka.",
+          "invalidates": "Nová minima a růst skladových zásob."
+        },
+        {
+          "horizon": "3–12 měsíců",
+          "title": "Další oslabení",
+          "text": "Slabší poptávka nebo dostupnější nabídka tlačí ceny níže.",
+          "confirms": "Pokles cen doprovázený růstem zásob.",
+          "invalidates": "Trvalý růst cen a úbytek zásob."
+        },
+        {
+          "horizon": "3–12 měsíců",
+          "title": "Obnovené napětí nabídky",
+          "text": "Výpadky dodávek mohou zvednout okamžitou cenu.",
+          "confirms": "Doložené výpadky, širší backwardation a úbytek zásob.",
+          "invalidates": "Dostupnější dodávky a contango."
+        }
+      ],
+      "bullBear": [
+        {
+          "metal": "copper",
+          "bull": "Stabilizace cen doprovázená nižšími zásobami.",
+          "bear": "Pokračující cenové oslabování při růstu zásob.",
+          "evidence": "Podmíněné varianty; samotný cenový pohyb neurčuje příčinu."
+        },
+        {
+          "metal": "zinc",
+          "bull": "Stabilizace cen doprovázená nižšími zásobami.",
+          "bear": "Pokračující cenové oslabování při růstu zásob.",
+          "evidence": "Podmíněné varianty; samotný cenový pohyb neurčuje příčinu."
+        },
+        {
+          "metal": "lead",
+          "bull": "Stabilizace cen doprovázená nižšími zásobami.",
+          "bear": "Pokračující cenové oslabování při růstu zásob.",
+          "evidence": "Podmíněné varianty; samotný cenový pohyb neurčuje příčinu."
+        }
+      ],
+      "forecasts": [],
+      "id": "weekly-2026-12-15-r1",
+      "revision": 1,
+      "createdAt": "2026-12-15T13:06:19.626Z"
     }
   ],
   "runs": [
@@ -77546,6 +77964,96 @@
           "message": "Poslední dostupný měsíc 2026-10; kontrola 2026-11-21. "
         }
       ]
+    },
+    {
+      "id": "collect-2026-12-15T13-05-24-790Z-41ec99",
+      "startedAt": "2026-12-15T13:05:19.851Z",
+      "finishedAt": "2026-12-15T13:05:24.790Z",
+      "status": "ok",
+      "loaded": 18,
+      "missing": [],
+      "validation": "passed",
+      "message": "Deterministický sběr veřejných tabulek. Starší historie a reporty zachovány.",
+      "sourceStatus": [
+        {
+          "sourceId": "uk-bank-holidays",
+          "status": "ok",
+          "latestDate": "2029-12-26",
+          "message": "Kalendář britských bankovních svátků pro výpočet pokrytí."
+        },
+        {
+          "sourceId": "west-copper-en-2026",
+          "status": "ok",
+          "latestDate": "2026-12-14",
+          "message": "Načtena jazyková verze stejného zdroje."
+        },
+        {
+          "sourceId": "west-copper-de-2026",
+          "status": "ok",
+          "latestDate": "2026-12-14",
+          "message": "Načtena jazyková verze stejného zdroje."
+        },
+        {
+          "sourceId": "west-zinc-en-2026",
+          "status": "ok",
+          "latestDate": "2026-12-14",
+          "message": "Načtena jazyková verze stejného zdroje."
+        },
+        {
+          "sourceId": "west-zinc-de-2026",
+          "status": "ok",
+          "latestDate": "2026-12-14",
+          "message": "Načtena jazyková verze stejného zdroje."
+        },
+        {
+          "sourceId": "west-lead-en-2026",
+          "status": "ok",
+          "latestDate": "2026-12-14",
+          "message": "Načtena jazyková verze stejného zdroje."
+        },
+        {
+          "sourceId": "west-lead-de-2026",
+          "status": "ok",
+          "latestDate": "2026-12-14",
+          "message": "Načtena jazyková verze stejného zdroje."
+        },
+        {
+          "sourceId": "wieland",
+          "status": "ok",
+          "latestDate": "2026-12-14",
+          "message": "Dvě shodná načtení; pouze Cash mědi a zinku, přednost má hlavní zdroj."
+        },
+        {
+          "sourceId": "cnb",
+          "status": "ok",
+          "latestDate": "2026-12-14",
+          "message": "Roční tabulka ČNB 2026"
+        },
+        {
+          "sourceId": "csu-cpi-2025",
+          "status": "ok",
+          "latestDate": "2026-11-01",
+          "message": "Poslední dostupný měsíc 2026-11; kontrola 2026-12-15. "
+        },
+        {
+          "sourceId": "eurostat-cz-ppi-2021",
+          "status": "ok",
+          "latestDate": "2026-10-01",
+          "message": "Poslední dostupný měsíc 2026-10; kontrola 2026-12-15. "
+        },
+        {
+          "sourceId": "eurostat-ea-hicp-2025",
+          "status": "ok",
+          "latestDate": "2026-10-01",
+          "message": "Poslední dostupný měsíc 2026-10; kontrola 2026-11-21. "
+        },
+        {
+          "sourceId": "bls-us-cpi-nsa",
+          "status": "ok",
+          "latestDate": "2026-11-01",
+          "message": "Poslední dostupný měsíc 2026-11; kontrola 2026-12-15. "
+        }
+      ]
     }
   ],
   "exclusions": [
@@ -77653,6 +78161,6 @@
       2029
     ],
     "sourceId": "uk-bank-holidays",
-    "retrievedAt": "2026-12-09T21:35:03.803Z"
+    "retrievedAt": "2026-12-15T13:05:19.851Z"
   }
 }
